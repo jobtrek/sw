@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.11](https://github.com/jobtrek/sw/compare/v1.0.10...v1.0.11) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump clap ([#218](https://github.com/jobtrek/sw/issues/218)) ([e1bcd72](https://github.com/jobtrek/sw/commit/e1bcd72faad4c88832fda770db21a8c23e277697))
+* **deps:** bump rust ([#216](https://github.com/jobtrek/sw/issues/216)) ([2919405](https://github.com/jobtrek/sw/commit/29194054680fba3a30dfe5d85b487ccf842be08a))
+
 ## [1.0.10](https://github.com/jobtrek/sw/compare/v1.0.9...v1.0.10) (2026-11-03)
 
 
