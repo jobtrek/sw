@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.12](https://github.com/jobtrek/sw/compare/v1.0.11...v1.0.12) (2026-12-08)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump clap ([#219](https://github.com/jobtrek/sw/issues/219)) ([a767b62](https://github.com/jobtrek/sw/commit/a767b627bde19ea02d88769195845f1b9a6bff9b))
+* **deps:** bump the docker-minor group with 2 updates ([#221](https://github.com/jobtrek/sw/issues/221)) ([a651698](https://github.com/jobtrek/sw/commit/a6516984ee6cbe071482c6abd196a61589574d62))
+
 ## [1.0.11](https://github.com/jobtrek/sw/compare/v1.0.10...v1.0.11) (2026-11-30)
 
 
